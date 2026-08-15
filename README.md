@@ -1,3 +1,4 @@
+GLOBAL ELECTRONICS RETAILERS ORDERS AND SALSE ANALYSIS REPORT 
 1.Project Overview
 This project focuses on analyzing global electronics retail orders and salse using Excel and Power BI. The dataset contains information related to Customers, Orders, products, categories, stores,countries and continents  across global retailers.
 2. Data Sources
@@ -85,6 +86,8 @@ DAX measures were created to calculate KPIs, Orders trends, and products categor
 •	Total Quantity of products.
 •	Total profit achieved.
 •	Top 10 products
+<img width="1170" height="650" alt="image" src="https://github.com/user-attachments/assets/6f1457e2-a4c2-4fba-b6ff-d117999572d8" />
+<img width="469" height="656" alt="image" src="https://github.com/user-attachments/assets/75e8da5d-d126-450e-b928-d879557c082b" />
 
  
 
@@ -110,6 +113,7 @@ Compare Orders across customers age category.
 •	Detailed orders and product Performance Report (Matrix Table)
 Provide detailed year-wise product category orders performance.
 	Screenshot of Dashboard 
+ <img width="1234" height="838" alt="image" src="https://github.com/user-attachments/assets/f0a169e2-8805-4e93-8f84-19af5b7c0aef" />
 9. Insights & Conclusions (SMART Analysis)
 
 	Specific
@@ -141,7 +145,8 @@ Provide detailed year-wise product category orders performance.
 •	Trends over time (peak in 2019, decline by 2021) allow setting realistic recovery goals. 10. 
 10. Final Conclusion
 	Yearly Orders Trend Analysis (Line Chart)
- 
+ <img width="981" height="364" alt="image" src="https://github.com/user-attachments/assets/07aa233e-7984-4b4b-bea9-a0ac254a8cf6" />
+
 	Descriptive Analysis (What happened?)
 •	The United States consistently dominates order volumes, peaking around 2019 (~3,500 orders).
 •	Other countries (UK, Germany, France, Italy, Canada, Australia, Netherlands) show modest growth until 2019, followed by declines.
@@ -165,7 +170,8 @@ o	Shifts in consumer preferences (e.g., move to online-only platforms).
 •	Leverage customer demographics: Target elder and senior groups (who showed higher order counts in the dashboard) with specialized offers.
 •	Monitor trends quarterly: Use predictive models to adjust inventory and marketing spend dynamically.
 	Profit Margin Category Share Analysis (pie Chart)
- 
+ <img width="767" height="383" alt="image" src="https://github.com/user-attachments/assets/0925a509-ca14-4421-b139-f881b6ba265f" />
+
 	Descriptive Analysis (What happened?)
 •	Revenue is distributed across three margin categories:
 o	High Margin: 42.94%
@@ -193,8 +199,9 @@ o	Low margins may decline unless used strategically for customer acquisition.
 •	Reevaluate low-margin strategy: Use them as entry-level products or promotional tools, but limit over-reliance to avoid eroding profitability.
 •	Set SMART goals: For example, aim to increase high-margin contribution from 42.94% to 47% within the next fiscal year by targeted campaigns.
 •	Monitor quarterly shifts: Track margin contributions regularly to adjust pricing and product mix dynamically.
-
-	Age category wise orders Comparison (Bar Chart) 
+	Age category wise orders Comparison (Bar Chart)
+<img width="740" height="324" alt="image" src="https://github.com/user-attachments/assets/cd55b183-f1da-4cca-a041-fa2fbc7cc275" />
+ 
 	Descriptive Analysis (What happened?)
 •	Elders placed the highest number of orders (4,947).
 •	Seniors (4,568) and Adults (4,554) are nearly equal, showing balanced engagement.
@@ -221,7 +228,8 @@ o	Low margins may decline unless used strategically for customer acquisition.
 •	SMART goal example: Increase young customer orders from 1,197 to 2,000 within the next year through targeted promotions and student offers.
 
 	Detailed orders and product Performance Report (Matrix Table)
- 
+ <img width="891" height="457" alt="image" src="https://github.com/user-attachments/assets/4f7af4d1-6284-4fc0-8569-4fa1ef088529" />
+
 	Descriptive Analysis (What happened?)
 •	Top categories by quantity sold:
 o	Computers (18,357) lead overall.
@@ -261,6 +269,8 @@ High-margin products contribute the largest share (42.5%), but medium margins (3
 Orders are balanced between male and female customers, while elder and senior groups dominate purchases
 The United States leads in order volume, peaking in 2019 before declining, while other countries show smaller but steady contributions.
 Computers, Cell Phones, and Entertainment products drive the highest quantities sold, with Contoso, Wide World Importers, and Southridge Video emerging as leading brands.
+
+
 
 
 
